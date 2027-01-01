@@ -1,5 +1,7 @@
 # GAME-Z Skills
 
+![GAME-Z · Pixel City](./assets/pixel-city.svg)
+
 **Game discovery · Competitor research · Release planning**
 
 [English](#english) · [简体中文](#简体中文) · [繁體中文](#繁體中文) · [日本語](#日本語) · [한국어](#한국어) · [Français](#français) · [Español](#español) · [Português](#português) · [Deutsch](#deutsch) · [Русский](#русский)
